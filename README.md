@@ -313,4 +313,4 @@ Jun Jet Tai, Jim Wong, Mauro Innocente, Nadjim Horri, James Brusey and Swee King
 AeroNav is an independent project built on [PyFlyt](https://github.com/jjshoots/PyFlyt). Credit for the original simulator belongs to the PyFlyt authors and contributors. PyFlyt is distributed under its [MIT license](https://github.com/jjshoots/PyFlyt/blob/master/LICENSE.txt). That license applies to the upstream software. No separate license for AeroNav's additions is asserted here.
 
 **Development disclosure**  
-I selected the navigation problem, configured the simulation, ran training on my laptop, tested the controls and documented failures. I used ChatGPT for the native training workflow, troubleshooting and README editing, and Claude (Anthropic) for assistance with the desktop dashboard, route search and documentation. Cursor was used later to verify the code against the logs, restore the route-planning dashboard files, fix confirmed interface and curriculum issues, and prepare this repository.
+I selected the navigation problem, configured the simulation, ran training on my laptop, tested the controls and documented failures.
